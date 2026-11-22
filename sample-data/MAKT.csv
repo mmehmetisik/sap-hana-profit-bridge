@@ -1,0 +1,63 @@
+MANDT,MATNR,SPRAS,MAKTX
+100,HM-HID-B,E,Seal and O-ring set
+100,HM-HID-B,T,Conta ve O-ring seti
+100,HM-HID-I,E,Cold-drawn steel tube
+100,HM-HID-I,T,Soğuk çekme çelik boru
+100,HM-HID-Y,E,Machined piston and cap
+100,HM-HID-Y,T,İşlenmiş piston ve kapak
+100,HM-KON-B,E,Bolts and fasteners
+100,HM-KON-B,T,Cıvata ve bağlantı elemanları
+100,HM-KON-I,E,Galvanised steel coil
+100,HM-KON-I,T,Galvaniz sac rulo
+100,HM-KON-Y,E,Roller shaft and housing
+100,HM-KON-Y,T,Rulo mili ve yatak
+100,HM-POM-B,E,Mechanical seal and gaskets
+100,HM-POM-B,T,Mekanik salmastra ve conta
+100,HM-POM-I,E,Stainless impeller and shaft
+100,HM-POM-I,T,Paslanmaz çark ve mil
+100,HM-POM-Y,E,Cast-iron pump casing
+100,HM-POM-Y,T,Pik döküm pompa gövdesi
+100,HM-RED-B,E,Oil seal and bolt set
+100,HM-RED-B,T,Keçe ve cıvata seti
+100,HM-RED-I,E,Gear steel
+100,HM-RED-I,T,Dişli çeliği
+100,HM-RED-Y,E,Cast gearbox housing
+100,HM-RED-Y,T,Döküm redüktör gövdesi
+100,HM-YED-B,E,Packaging and labels
+100,HM-YED-B,T,Ambalaj ve etiket
+100,HM-YED-I,E,Rubber and polymer compound
+100,HM-YED-I,T,Kauçuk ve polimer hammadde
+100,HM-YED-Y,E,Machined metal part
+100,HM-YED-Y,T,İşlenmiş metal parça
+100,HS-050,E,Hydraulic cylinder Ø50
+100,HS-050,T,Hidrolik silindir Ø50
+100,HS-080,E,Hydraulic cylinder Ø80
+100,HS-080,T,Hidrolik silindir Ø80
+100,HT-012,E,Industrial hose DN12 (metre)
+100,HT-012,T,Endüstriyel hortum DN12 (metre)
+100,HU-015,E,Hydraulic power unit 15 kW
+100,HU-015,T,Hidrolik güç ünitesi 15 kW
+100,HV-010,E,Hydraulic valve block
+100,HV-010,T,Hidrolik valf bloğu
+100,KB-120,E,Conveyor belt module 1.2 m
+100,KB-120,T,"Konveyör bant modülü 1,2 m"
+100,KP-020,E,Flexible coupling
+100,KP-020,T,Elastik kaplin
+100,KR-089,E,Conveyor roller Ø89
+100,KR-089,T,Konveyör rulosu Ø89
+100,KT-300,E,Drive pulley
+100,KT-300,T,Tahrik tamburu
+100,PS-025,E,Centrifugal pump 2.5 kW
+100,PS-025,T,"Santrifüj pompa 2,5 kW"
+100,PS-075,E,Centrifugal pump 7.5 kW
+100,PS-075,T,"Santrifüj pompa 7,5 kW"
+100,RD-040,E,Helical gear reducer 4 kW
+100,RD-040,T,Helisel redüktör 4 kW
+100,RD-110,E,Helical gear reducer 11 kW
+100,RD-110,T,Helisel redüktör 11 kW
+100,YC-001,E,Seal kit
+100,YC-001,T,Sızdırmazlık seti
+100,YF-002,E,Filter cartridge
+100,YF-002,T,Filtre kartuşu
+100,YR-003,E,Bearing kit
+100,YR-003,T,Rulman seti
