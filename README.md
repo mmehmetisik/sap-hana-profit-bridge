@@ -17,6 +17,8 @@
 
 ![October 2026: STOP — TRY 2.15M of the drop may not be real; the bridge and its answer](images/01-why-did-profit-fall.png)
 
+▶️ **Demo video:** [53 seconds, with voice-over](video/sap-hana-profit-bridge-en-voiced.mp4) (text-to-speech voice, Kokoro, generated locally)
+
 **Part 4 of my SAP HANA Finance Series.** Part 1: [13-week cash forecast](https://github.com/mmehmetisik/sap-hana-cash-forecast) ·
 Part 2: [VAT return pre-filing check](https://github.com/mmehmetisik/sap-hana-vat-precheck) ·
 Part 3: [Bank reconciliation assistant](https://github.com/mmehmetisik/sap-hana-bank-reconciliation).
@@ -257,6 +259,7 @@ UI5 Web Components 2.29 (SAP Fiori Horizon) · Recharts · pytest
 ## What is in this repository
 
 - This README and the screenshots in [`images/`](images/). A script takes them from the running app; nothing is edited by hand.
+- Demo video: [`video/`](video/).
 - The HANA tables: [`hana/schema.sql`](hana/schema.sql). The bridge functions are part of the engine and are not here.
 - The formulas and rules with sources: [`RULES.md`](RULES.md).
 - Small sample data from exam 2's October 2026, [`sample-data/`](sample-data/): the bridge
