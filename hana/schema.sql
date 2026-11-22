@@ -43,6 +43,13 @@ CREATE COLUMN TABLE A004 (
   MATNR NVARCHAR(40), DATBI NVARCHAR(8), DATAB NVARCHAR(8), KNUMH NVARCHAR(10),
   PRIMARY KEY (MANDT, KAPPL, KSCHL, VKORG, VTWEG, MATNR, DATBI))
 -- @@
+-- PR00 customer-specific price (fixed contract price): sales organisation / channel / customer / material. In SAP's
+-- access sequence it is read before the material (A004); a valid record replaces the list price.
+CREATE COLUMN TABLE A005 (
+  MANDT NVARCHAR(3), KAPPL NVARCHAR(2), KSCHL NVARCHAR(4), VKORG NVARCHAR(4), VTWEG NVARCHAR(2),
+  KUNNR NVARCHAR(10), MATNR NVARCHAR(40), DATBI NVARCHAR(8), DATAB NVARCHAR(8), KNUMH NVARCHAR(10),
+  PRIMARY KEY (MANDT, KAPPL, KSCHL, VKORG, VTWEG, KUNNR, MATNR, DATBI))
+-- @@
 -- K007 customer discount (percent): sales organisation / channel / division / customer.
 CREATE COLUMN TABLE A007 (
   MANDT NVARCHAR(3), KAPPL NVARCHAR(2), KSCHL NVARCHAR(4), VKORG NVARCHAR(4), VTWEG NVARCHAR(2),
